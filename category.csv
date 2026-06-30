@@ -1,0 +1,1001 @@
+﻿category_id,Book_category
+101,Poetry
+102,Historical Fiction
+103,Fiction
+104,Mystery
+105,History
+106,Young Adult
+107,Business
+108,Default
+109,Default
+110,Poetry
+111,Default
+112,Poetry
+113,Young Adult
+114,Sequential Art
+115,Music
+116,Music
+117,Poetry
+118,Science Fiction
+119,Politics
+120,Travel
+121,Thriller
+122,Music
+123,Food and Drink
+124,Romance
+125,Romance
+126,Childrens
+127,Default
+128,Default
+129,Nonfiction
+130,Art
+131,Spirituality
+132,Nonfiction
+133,Thriller
+134,Childrens
+135,Philosophy
+136,Default
+137,Default
+138,Mystery
+139,Thriller
+140,Poetry
+141,Poetry
+142,Nonfiction
+143,Fiction
+144,Nonfiction
+145,New Adult
+146,Contemporary
+147,Fiction
+148,Poetry
+149,Nonfiction
+150,Fantasy
+151,History
+152,Sequential Art
+153,Nonfiction
+154,Sequential Art
+155,Fiction
+156,Add a comment
+157,Childrens
+158,Food and Drink
+159,Mystery
+160,Young Adult
+161,Sequential Art
+162,Fiction
+163,Science
+164,Add a comment
+165,Nonfiction
+166,Default
+167,Nonfiction
+168,Nonfiction
+169,Philosophy
+170,Health
+171,Add a comment
+172,History
+173,Spirituality
+174,Nonfiction
+175,Default
+176,Horror
+177,Fantasy
+178,Sequential Art
+179,Nonfiction
+180,Sequential Art
+181,Sequential Art
+182,Fantasy
+183,Sequential Art
+184,History
+185,Sequential Art
+186,Sequential Art
+187,Sequential Art
+188,Self Help
+189,Add a comment
+190,Young Adult
+191,Food and Drink
+192,Fantasy
+193,Food and Drink
+194,Sequential Art
+195,Sequential Art
+196,Sequential Art
+197,Food and Drink
+198,Add a comment
+199,Science Fiction
+200,Nonfiction
+201,Science
+202,Sequential Art
+203,Sequential Art
+204,Self Help
+205,Romance
+206,Sequential Art
+207,Historical Fiction
+208,Romance
+209,Romance
+210,Nonfiction
+211,Religion
+212,Sequential Art
+213,Fantasy
+214,Sequential Art
+215,Sequential Art
+216,Nonfiction
+217,Young Adult
+218,Default
+219,Sequential Art
+220,Fantasy
+221,Nonfiction
+222,Default
+223,Default
+224,Mystery
+225,Historical Fiction
+226,Young Adult
+227,Fantasy
+228,Christian
+229,Religion
+230,Science Fiction
+231,Fiction
+232,Default
+233,Fantasy
+234,History
+235,Default
+236,Childrens
+237,Romance
+238,Fiction
+239,Business
+240,Philosophy
+241,Sequential Art
+242,Default
+243,Fiction
+244,Default
+245,Science Fiction
+246,Nonfiction
+247,Nonfiction
+248,Food and Drink
+249,Mystery
+250,New Adult
+251,New Adult
+252,Food and Drink
+253,Crime
+254,Default
+255,Historical Fiction
+256,Fantasy
+257,Default
+258,Nonfiction
+259,Default
+260,Food and Drink
+261,Default
+262,Nonfiction
+263,Default
+264,Autobiography
+265,Business
+266,Romance
+267,Romance
+268,Science Fiction
+269,Nonfiction
+270,Business
+271,Add a comment
+272,Default
+273,Young Adult
+274,Default
+275,Christian Fiction
+276,Default
+277,Poetry
+278,Young Adult
+279,Poetry
+280,Historical Fiction
+281,Add a comment
+282,Default
+283,Biography
+284,Childrens
+285,Young Adult
+286,Default
+287,Womens Fiction
+288,Fantasy
+289,Default
+290,Travel
+291,Young Adult
+292,Horror
+293,Default
+294,Fiction
+295,Sequential Art
+296,Default
+297,Default
+298,Default
+299,Romance
+300,Food and Drink
+301,Erotica
+302,Nonfiction
+303,Christian Fiction
+304,Spirituality
+305,Nonfiction
+306,Nonfiction
+307,Default
+308,Sequential Art
+309,Sequential Art
+310,Default
+311,Default
+312,Default
+313,Cultural
+314,Default
+315,Nonfiction
+316,History
+317,Thriller
+318,Sequential Art
+319,Young Adult
+320,Politics
+321,Nonfiction
+322,Nonfiction
+323,Sequential Art
+324,Childrens
+325,Default
+326,Young Adult
+327,Default
+328,Childrens
+329,Sequential Art
+330,Young Adult
+331,Nonfiction
+332,Default
+333,Add a comment
+334,Romance
+335,Fiction
+336,Fiction
+337,Fantasy
+338,Default
+339,Add a comment
+340,Default
+341,Default
+342,Historical Fiction
+343,Psychology
+344,Humor
+345,Horror
+346,Nonfiction
+347,Mystery
+348,Add a comment
+349,Fantasy
+350,Food and Drink
+351,Thriller
+352,Fiction
+353,Add a comment
+354,Young Adult
+355,Fantasy
+356,Nonfiction
+357,Thriller
+358,Mystery
+359,Mystery
+360,Fiction
+361,Nonfiction
+362,Sequential Art
+363,Fiction
+364,Default
+365,Science
+366,Contemporary
+367,Sequential Art
+368,Fiction
+369,Travel
+370,Poetry
+371,Sequential Art
+372,Sequential Art
+373,Childrens
+374,Poetry
+375,Horror
+376,Self Help
+377,Childrens
+378,Humor
+379,Nonfiction
+380,Sequential Art
+381,Fiction
+382,Fiction
+383,Young Adult
+384,Fiction
+385,Add a comment
+386,Business
+387,Childrens
+388,Default
+389,Sequential Art
+390,Music
+391,Nonfiction
+392,Default
+393,Nonfiction
+394,Default
+395,Food and Drink
+396,Fantasy
+397,Humor
+398,Fiction
+399,Humor
+400,Default
+401,Romance
+402,Nonfiction
+403,Default
+404,Religion
+405,Historical Fiction
+406,Art
+407,Nonfiction
+408,Default
+409,Fiction
+410,Sequential Art
+411,Fiction
+412,Nonfiction
+413,Health
+414,Young Adult
+415,Horror
+416,Fantasy
+417,Fiction
+418,Default
+419,Christian
+420,Fiction
+421,Add a comment
+422,Default
+423,Fantasy
+424,Default
+425,Default
+426,Default
+427,Add a comment
+428,Young Adult
+429,Default
+430,Default
+431,Nonfiction
+432,Nonfiction
+433,Sequential Art
+434,Food and Drink
+435,Food and Drink
+436,Fiction
+437,Sequential Art
+438,Young Adult
+439,Add a comment
+440,Default
+441,Historical
+442,Sequential Art
+443,Nonfiction
+444,Mystery
+445,Mystery
+446,Add a comment
+447,Add a comment
+448,Fiction
+449,History
+450,Add a comment
+451,History
+452,Default
+453,Fantasy
+454,Add a comment
+455,Food and Drink
+456,Nonfiction
+457,Womens Fiction
+458,Science
+459,Fantasy
+460,Fiction
+461,Add a comment
+462,Nonfiction
+463,Add a comment
+464,Psychology
+465,Young Adult
+466,Fiction
+467,Nonfiction
+468,Add a comment
+469,Young Adult
+470,Nonfiction
+471,Default
+472,Business
+473,Horror
+474,Mystery
+475,Add a comment
+476,Young Adult
+477,Mystery
+478,Mystery
+479,Historical Fiction
+480,Default
+481,Mystery
+482,Nonfiction
+483,Food and Drink
+484,Politics
+485,Default
+486,Romance
+487,Horror
+488,Mystery
+489,Historical Fiction
+490,Food and Drink
+491,Default
+492,Mystery
+493,Nonfiction
+494,Fiction
+495,Business
+496,Romance
+497,Science Fiction
+498,Biography
+499,Mystery
+500,Romance
+501,Fiction
+502,Nonfiction
+503,Autobiography
+504,Historical Fiction
+505,Fiction
+506,Autobiography
+507,Womens Fiction
+508,Psychology
+509,Womens Fiction
+510,Young Adult
+511,Fiction
+512,Food and Drink
+513,Business
+514,Science Fiction
+515,Default
+516,Nonfiction
+517,Romance
+518,Fiction
+519,Nonfiction
+520,Health
+521,Add a comment
+522,Add a comment
+523,Default
+524,Default
+525,Fiction
+526,Default
+527,Food and Drink
+528,Default
+529,Science
+530,Religion
+531,Health
+532,Young Adult
+533,Novels
+534,Childrens
+535,Default
+536,Default
+537,Spirituality
+538,Sequential Art
+539,Humor
+540,Young Adult
+541,Nonfiction
+542,Art
+543,Fantasy
+544,Add a comment
+545,Add a comment
+546,Nonfiction
+547,Nonfiction
+548,Nonfiction
+549,Travel
+550,Default
+551,Art
+552,Nonfiction
+553,Default
+554,Fiction
+555,Short Stories
+556,Business
+557,Young Adult
+558,Nonfiction
+559,Suspense
+560,Christian Fiction
+561,Sequential Art
+562,Nonfiction
+563,Philosophy
+564,Music
+565,Poetry
+566,Young Adult
+567,Fiction
+568,Nonfiction
+569,Nonfiction
+570,Nonfiction
+571,Poetry
+572,Default
+573,Music
+574,Philosophy
+575,Default
+576,Default
+577,Nonfiction
+578,Fiction
+579,Poetry
+580,Art
+581,Default
+582,Young Adult
+583,Default
+584,Science
+585,Default
+586,History
+587,Nonfiction
+588,Nonfiction
+589,Nonfiction
+590,Nonfiction
+591,Food and Drink
+592,History
+593,Self Help
+594,Default
+595,Mystery
+596,Spirituality
+597,Travel
+598,Humor
+599,Default
+600,Childrens
+601,Art
+602,Science
+603,Default
+604,Default
+605,Add a comment
+606,Biography
+607,Add a comment
+608,Historical Fiction
+609,Fiction
+610,Mystery
+611,Art
+612,Default
+613,Add a comment
+614,Default
+615,Romance
+616,Fiction
+617,Childrens
+618,Business
+619,Childrens
+620,Childrens
+621,Young Adult
+622,Food and Drink
+623,Womens Fiction
+624,Fiction
+625,Christian Fiction
+626,Default
+627,Poetry
+628,Fantasy
+629,Add a comment
+630,Food and Drink
+631,Food and Drink
+632,Add a comment
+633,Sequential Art
+634,Nonfiction
+635,Nonfiction
+636,Fantasy
+637,Mystery
+638,Christian Fiction
+639,Music
+640,Christian
+641,Biography
+642,Philosophy
+643,Travel
+644,History
+645,Fantasy
+646,Default
+647,History
+648,Default
+649,Mystery
+650,Nonfiction
+651,Default
+652,Add a comment
+653,Historical Fiction
+654,Default
+655,Travel
+656,Add a comment
+657,Add a comment
+658,Historical
+659,Default
+660,Poetry
+661,Food and Drink
+662,Young Adult
+663,Default
+664,Add a comment
+665,Default
+666,Add a comment
+667,Fiction
+668,Mystery
+669,Nonfiction
+670,Self Help
+671,Thriller
+672,Nonfiction
+673,Add a comment
+674,Sequential Art
+675,Fiction
+676,Sequential Art
+677,History
+678,Food and Drink
+679,Psychology
+680,Travel
+681,Historical Fiction
+682,Young Adult
+683,Nonfiction
+684,Young Adult
+685,Default
+686,Young Adult
+687,Music
+688,Classics
+689,Add a comment
+690,Fantasy
+691,Food and Drink
+692,Classics
+693,History
+694,Fiction
+695,History
+696,Science
+697,Fiction
+698,Default
+699,Fantasy
+700,Fiction
+701,Default
+702,Young Adult
+703,Poetry
+704,Default
+705,Fantasy
+706,Young Adult
+707,Nonfiction
+708,Fiction
+709,Default
+710,Default
+711,Horror
+712,Science
+713,Nonfiction
+714,Food and Drink
+715,Childrens
+716,Young Adult
+717,Academic
+718,Fiction
+719,Thriller
+720,Young Adult
+721,Young Adult
+722,Default
+723,Default
+724,Default
+725,Sequential Art
+726,Science Fiction
+727,Default
+728,Add a comment
+729,Add a comment
+730,Default
+731,Horror
+732,Fiction
+733,Sequential Art
+734,Nonfiction
+735,Philosophy
+736,Poetry
+737,Default
+738,Autobiography
+739,Young Adult
+740,History
+741,Default
+742,Romance
+743,Add a comment
+744,Fantasy
+745,Add a comment
+746,Default
+747,Default
+748,Classics
+749,Romance
+750,Historical Fiction
+751,Nonfiction
+752,Default
+753,Classics
+754,Nonfiction
+755,Nonfiction
+756,Fantasy
+757,Sequential Art
+758,Thriller
+759,Fantasy
+760,Womens Fiction
+761,Womens Fiction
+762,Fantasy
+763,Default
+764,Music
+765,Music
+766,Horror
+767,Horror
+768,Default
+769,Horror
+770,Classics
+771,Horror
+772,Default
+773,Young Adult
+774,Fantasy
+775,Fantasy
+776,Fantasy
+777,Classics
+778,Nonfiction
+779,Historical Fiction
+780,Sequential Art
+781,Thriller
+782,Romance
+783,Default
+784,Romance
+785,Classics
+786,Womens Fiction
+787,Fiction
+788,Classics
+789,Romance
+790,Spirituality
+791,Religion
+792,Horror
+793,Default
+794,Classics
+795,Default
+796,Default
+797,Default
+798,Humor
+799,Nonfiction
+800,Contemporary
+801,Young Adult
+802,Historical Fiction
+803,Nonfiction
+804,Food and Drink
+805,Nonfiction
+806,Nonfiction
+807,Young Adult
+808,Default
+809,Womens Fiction
+810,Nonfiction
+811,Fiction
+812,Psychology
+813,Childrens
+814,Sequential Art
+815,Womens Fiction
+816,Thriller
+817,Add a comment
+818,Childrens
+819,Horror
+820,Food and Drink
+821,Mystery
+822,Sequential Art
+823,Fantasy
+824,Travel
+825,Biography
+826,Science Fiction
+827,Add a comment
+828,Historical Fiction
+829,Add a comment
+830,Romance
+831,Classics
+832,Default
+833,Romance
+834,Fiction
+835,Young Adult
+836,Womens Fiction
+837,Nonfiction
+838,Default
+839,Default
+840,Childrens
+841,Business
+842,Historical Fiction
+843,Young Adult
+844,Fiction
+845,Fiction
+846,Add a comment
+847,History
+848,Historical Fiction
+849,Default
+850,Default
+851,Horror
+852,Default
+853,Add a comment
+854,Mystery
+855,Add a comment
+856,Science
+857,Science
+858,Womens Fiction
+859,Default
+860,Childrens
+861,Fiction
+862,Mystery
+863,Classics
+864,Add a comment
+865,Add a comment
+866,Childrens
+867,Add a comment
+868,Default
+869,Sports and Games
+870,Add a comment
+871,Default
+872,Food and Drink
+873,Fiction
+874,Science
+875,Nonfiction
+876,Nonfiction
+877,Womens Fiction
+878,Womens Fiction
+879,Fantasy
+880,Default
+881,Add a comment
+882,Science
+883,Young Adult
+884,Add a comment
+885,Sequential Art
+886,Autobiography
+887,Add a comment
+888,Nonfiction
+889,Business
+890,Romance
+891,Childrens
+892,Science Fiction
+893,Default
+894,Sequential Art
+895,Sequential Art
+896,Default
+897,Nonfiction
+898,Sequential Art
+899,Default
+900,Default
+901,Nonfiction
+902,Nonfiction
+903,Travel
+904,Humor
+905,Default
+906,Nonfiction
+907,Fantasy
+908,Autobiography
+909,Add a comment
+910,Autobiography
+911,Fiction
+912,Science Fiction
+913,Autobiography
+914,Default
+915,Nonfiction
+916,Nonfiction
+917,Young Adult
+918,Default
+919,Humor
+920,Young Adult
+921,Fiction
+922,Nonfiction
+923,Default
+924,Nonfiction
+925,Fiction
+926,Nonfiction
+927,Christian Fiction
+928,Womens Fiction
+929,Nonfiction
+930,Food and Drink
+931,History
+932,Horror
+933,Childrens
+934,Humor
+935,Fantasy
+936,Childrens
+937,Sequential Art
+938,Nonfiction
+939,Default
+940,Young Adult
+941,Historical Fiction
+942,Sequential Art
+943,Sports and Games
+944,Add a comment
+945,Adult Fiction
+946,Default
+947,Mystery
+948,Fantasy
+949,Default
+950,Science Fiction
+951,Default
+952,Science Fiction
+953,Nonfiction
+954,Default
+955,Default
+956,Fantasy
+957,Default
+958,Fiction
+959,Childrens
+960,Add a comment
+961,Psychology
+962,Young Adult
+963,Parenting
+964,Mystery
+965,Default
+966,Nonfiction
+967,Young Adult
+968,Nonfiction
+969,Nonfiction
+970,Nonfiction
+971,Sequential Art
+972,Fiction
+973,Historical Fiction
+974,Romance
+975,Classics
+976,Default
+977,Sequential Art
+978,Fantasy
+979,Childrens
+980,Nonfiction
+981,Young Adult
+982,Classics
+983,Nonfiction
+984,Default
+985,Fantasy
+986,Autobiography
+987,Psychology
+988,Add a comment
+989,Nonfiction
+990,Add a comment
+991,Sequential Art
+992,Fiction
+993,Sports and Games
+994,Sequential Art
+995,Philosophy
+996,Young Adult
+997,Music
+998,Nonfiction
+999,Nonfiction
+1000,Young Adult
+1001,Sequential Art
+1002,Childrens
+1003,Sequential Art
+1004,Historical Fiction
+1005,Romance
+1006,Fiction
+1007,Art
+1008,Paranormal
+1009,Fantasy
+1010,Poetry
+1011,Nonfiction
+1012,Science Fiction
+1013,Romance
+1014,Default
+1015,Sequential Art
+1016,Nonfiction
+1017,Classics
+1018,Fiction
+1019,Fantasy
+1020,Science
+1021,Historical Fiction
+1022,Sequential Art
+1023,Add a comment
+1024,Add a comment
+1025,Mystery
+1026,Philosophy
+1027,Default
+1028,Fantasy
+1029,Classics
+1030,Add a comment
+1031,Science Fiction
+1032,Add a comment
+1033,New Adult
+1034,Young Adult
+1035,Mystery
+1036,Mystery
+1037,Nonfiction
+1038,Womens Fiction
+1039,Sequential Art
+1040,Add a comment
+1041,Religion
+1042,Fiction
+1043,Young Adult
+1044,Default
+1045,Historical Fiction
+1046,Sequential Art
+1047,Fantasy
+1048,Default
+1049,New Adult
+1050,Fantasy
+1051,Sports and Games
+1052,Classics
+1053,Sequential Art
+1054,Romance
+1055,Sequential Art
+1056,Default
+1057,Sequential Art
+1058,Sequential Art
+1059,Fantasy
+1060,Fantasy
+1061,Default
+1062,Music
+1063,New Adult
+1064,Classics
+1065,Fantasy
+1066,Romance
+1067,Sequential Art
+1068,Philosophy
+1069,Childrens
+1070,Historical Fiction
+1071,Add a comment
+1072,Romance
+1073,Fiction
+1074,Default
+1075,Romance
+1076,Sports and Games
+1077,Sequential Art
+1078,Science Fiction
+1079,Sequential Art
+1080,Sequential Art
+1081,Default
+1082,Music
+1083,Romance
+1084,Classics
+1085,Nonfiction
+1086,Romance
+1087,Religion
+1088,Childrens
+1089,Romance
+1090,Fiction
+1091,Womens Fiction
+1092,Romance
+1093,Mystery
+1094,Sequential Art
+1095,Philosophy
+1096,Classics
+1097,Sequential Art
+1098,Historical Fiction
+1099,Mystery
+1100,Travel
