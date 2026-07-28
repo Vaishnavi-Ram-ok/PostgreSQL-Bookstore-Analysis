@@ -1,0 +1,1 @@
+Bookstore Sales Analysis with PostgreSQL — An end-to-end SQL analytics project that uncovers business insights from bookstore data using PostgreSQL. Includes data exploration, sales analysis, customer segmentation, inventory tracking, and advanced SQL techniques for real-world business intelligence.
